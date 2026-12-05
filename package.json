@@ -67,7 +67,7 @@
     "site:dev": "vitepress dev docs",
     "site:build": "vitepress build docs",
     "site:preview": "vitepress preview docs",
-    "release": "changelogen --release --push",
+    "release": "changelogen --release --push --no-open --no-github",
     "prepublishOnly": "bun run typecheck && bun test && bun run test:node"
   },
   "peerDependencies": {
