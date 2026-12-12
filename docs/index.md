@@ -124,6 +124,10 @@ stands on its own.
     <strong>@xtandard/permissions</strong>
     <span>Roles, per-user grants and relationships (ReBAC) for TypeScript apps, as a library.</span>
   </a>
+  <a class="ecosystem-card" href="https://me.xantiagoma.com/xtandard-events/" target="_blank">
+    <strong>@xtandard/events</strong>
+    <span>Event tracking and product analytics on your own Postgres or SQLite: a Segment and Mixpanel alternative as a library.</span>
+  </a>
   <a class="ecosystem-card" href="https://me.xantiagoma.com/xtandard-image/" target="_blank">
     <strong>xtandard-image</strong>
     <span>Self-hosted image and video processing in Go and libvips, with imgproxy-compatible URLs.</span>
